@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Yudi & Pitri</title>
+    <meta name="description" content="Undangan pernikahan digital Yudi Ardiansyah & Pitri.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+    <!-- Premium background elements -->
+    <div class="bg-gradient"></div>
+    <div class="bg-pattern"></div>
+    
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+        <source src="assets/wedding_nasheed.mp3" type="audio/mpeg">
+    </audio>
+    <button id="music-toggle" class="music-toggle">
+        <span class="icon-music">🎵</span>
+    </button>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Cover Screen -->
+    <div id="cover-screen" class="cover-screen">
+        <div class="cover-content">
+            <p class="subtitle">The Wedding Of</p>
+            <h1 class="couple-title">Yudi <span class="and-symbol">&amp;</span> Pitri</h1>
+            <p class="cover-date">05 Juni 2026</p>
+            <p class="cover-welcome">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+            <button id="btn-open-invitation" class="btn-open">
+                <span class="icon-mail">✉</span> Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero" id="hero-section">
+            <!-- Floating gold dust particles -->
+            <div class="particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+            
+            <div class="hero-content">
+                <p class="subtitle hero-anim-1">The Wedding Of</p>
+                <h1 class="couple-title hero-anim-2">Yudi <br><span class="and-symbol">&amp;</span><br> Pitri</h1>
+                <p class="date-hero hero-anim-3">Juni 2026</p>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator hero-anim-4">
+                <span>Gulir ke Bawah</span>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <!-- Profile Section -->
+        <section class="profile reveal" id="profile-section">
+            <h2 class="section-title">Mempelai</h2>
+            <div class="couple-profiles">
+                <!-- Groom -->
+                <div class="profile-card">
+                    <h3 class="name">Yudi Ardiansyah</h3>
+                    <p class="parents">Putra Ketiga (Ke-3) dari <br> Bapak Wanda & Ibu Kawisah</p>
+                </div>
+                
+                <!-- Bride -->
+                <div class="profile-card">
+                    <h3 class="name">Pitriani</h3>
+                    <p class="parents">Putri Pertama (Ke-1) dari <br> Bapak H. Jaen & Ibu Hj. Wiwin</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Agenda Section -->
+        <section class="agenda reveal" id="agenda-section">
+            <h2 class="section-title">Jadwal Acara</h2>
+            
+            <div class="tab-content-wrapper" style="min-height: auto; padding: 0;">
+                <!-- AGENDA: AKAD NIKAH -->
+                <div id="agenda-akad" class="event-card active" style="position: static; opacity: 1; transform: none; pointer-events: auto;">
+                    <h3>Akad Nikah</h3>
+                    <p class="date">Jumat, 05 Juni 2026</p>
+                    <p class="time">Jam 08.00 WIB s/d Selesai</p>
+                    <div class="address-box">
+                        <p class="address"><strong>Tempat: Kediaman Mempelai Wanita</strong><br>
+                        Kp. Cipatat Rt. 008/004, Desa Sukajaya, Kec. Pabuaran, Kab. Sukabumi, Prov. Jawa Barat</p>
+                    </div>
+                    <a href="https://maps.app.goo.gl/3ZSgetdStSSYJLUQA?g_st=ac" target="_blank" class="btn-maps">
+                        <span class="icon">📍</span> Buka Peta Akad
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Countdown Section -->
+        <section class="countdown-section reveal">
+            <h2 class="section-title" id="countdown-title">Menuju Akad Nikah</h2>
+            <div class="countdown-container" id="countdown">
+                <div class="time-box">
+                    <span class="time-val" id="days">00</span>
+                    <span class="time-label">Hari</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-val" id="hours">00</span>
+                    <span class="time-label">Jam</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-val" id="minutes">00</span>
+                    <span class="time-label">Menit</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-val" id="seconds">00</span>
+                    <span class="time-label">Detik</span>
+                </div>
+            </div>
+            <p class="countdown-message" id="countdown-message"></p>
+        </section>
+
+        <!-- Pre-Wedding Gallery Section -->
+        <section class="gallery reveal" id="gallery-section">
+            <h2 class="section-title">Galeri Pre-Wedding</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/IMG-20260528-WA0007.jpg.jpeg" alt="Pre-wedding 1" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/IMG-20260528-WA0010.jpg.jpeg" alt="Pre-wedding 2" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/IMG-20260528-WA0013.jpg.jpeg" alt="Pre-wedding 3" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Wedding Gift Section -->
+        <section class="gift reveal" id="gift-section">
+            <h2 class="section-title">Wedding Gift</h2>
+            <p class="gift-desc">Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Namun jika Anda ingin memberikan tanda kasih untuk kami, Anda dapat memberikannya melalui:</p>
+            
+            <div class="gift-container">
+                <!-- Gift Card Yudi -->
+                <div class="gift-card premium-card">
+                    <h3 class="bank-name">DANA (Mempelai Pria)</h3>
+                    <div class="qr-wrapper">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=083805857369&color=0B1914&bgcolor=C5A059" alt="QR Code DANA Yudi" class="qr-code">
+                    </div>
+                    <p class="account-name">a.n. Yudi</p>
+                    <div class="account-number-box">
+                        <span id="dana-number-1">083805857369</span>
+                        <button class="btn-copy" data-target="dana-number-1">Salin</button>
+                    </div>
+                </div>
+
+                <!-- Gift Card Pitri -->
+                <div class="gift-card premium-card">
+                    <h3 class="bank-name">DANA (Mempelai Wanita)</h3>
+                    <div class="qr-wrapper">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=085720752500&color=0B1914&bgcolor=C5A059" alt="QR Code DANA Pitri" class="qr-code">
+                    </div>
+                    <p class="account-name">a.n. Pitri</p>
+                    <div class="account-number-box">
+                        <span id="dana-number-2">085720752500</span>
+                        <button class="btn-copy" data-target="dana-number-2">Salin</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wedding Wishes Section -->
+        <section class="wishes reveal">
+            <h2 class="section-title">Ucapan & Doa</h2>
+            <div class="wishes-container">
+                <form id="wishes-form">
+                    <input type="text" id="wish-name" placeholder="Nama Anda" required>
+                    <textarea id="wish-message" rows="4" placeholder="Berikan ucapan dan doa restu Anda..." required></textarea>
+                    <button type="submit" class="btn-submit">Kirim Ucapan</button>
+                </form>
+                
+                <div class="wishes-list" id="wishes-list">
+                    <!-- Default initial message -->
+                    <div class="wish-item">
+                        <div class="wish-header">
+                            <strong>Keluarga Besar</strong>
+                            <span class="wish-time">Baru saja</span>
+                        </div>
+                        <p>Selamat menempuh hidup baru, semoga menjadi keluarga yang sakinah, mawaddah, dan warahmah.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer style="text-align: center; padding: 2rem; color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 70px;">
+        <p>&copy; 2026 The Wedding of Yudi & Pitri</p>
+    </footer>
+
+    <!-- Bottom Navigation Bar -->
+    <nav class="bottom-nav">
+        <a href="#hero-section" class="nav-item active">
+            <span class="nav-icon">🏠</span>
+            <span class="nav-text">Beranda</span>
+        </a>
+        <a href="#profile-section" class="nav-item">
+            <span class="nav-icon">💑</span>
+            <span class="nav-text">Mempelai</span>
+        </a>
+        <a href="#agenda-section" class="nav-item">
+            <span class="nav-icon">📅</span>
+            <span class="nav-text">Jadwal</span>
+        </a>
+        <a href="#gallery-section" class="nav-item">
+            <span class="nav-icon">📷</span>
+            <span class="nav-text">Galeri</span>
+        </a>
+        <a href="#gift-section" class="nav-item">
+            <span class="nav-icon">🎁</span>
+            <span class="nav-text">Hadiah</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
